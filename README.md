@@ -1,6 +1,6 @@
 # Yo! I’m Santein.
 
-I make browser games, pixel-art tools and little synths. I’m building my own arcade cabinet, too.
+I make stuff! I’m building my own arcade cabinet, too.
 
 [Browse the projects ↓](#pick-something-to-play)
 
