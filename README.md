@@ -1,6 +1,6 @@
-# Yo! I’m Santein.
+# Yo, I’m Santein.
 
-I make stuff! I’m building my own arcade cabinet, too.
+I make stuff and things! I’m building my own arcade cabinet, too.
 
 [Browse the projects ↓](#pick-something-to-play)
 
